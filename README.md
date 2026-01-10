@@ -19,7 +19,9 @@
 
 *Une application web de synthèse sonore qui génère du son en temps réel via l'API Web Audio, tout en affichant dynamiquement le code JavaScript sous-jacent.*
 
-[Démo en ligne](#-démo) • [Fonctionnalités](#-fonctionnalités) • [Installation](#-installation) • [Documentation](#-documentation-technique)
+[Démo en ligne](https://la404family.github.io/JS-sound-Maker/) • [Fonctionnalités](#-fonctionnalités) • [Installation](#-installation) • [Documentation](#-documentation-technique)
+
+![Interface JS Sound Maker](readmeImage.png)
 
 </div>
 
@@ -103,7 +105,7 @@ Ensuite, ouvrez `http://localhost:8000` dans votre navigateur.
 
 ## 📁 Structure du projet
 
-```
+```text
 js-sound-maker/
 │
 ├── 📄 index.html          # Structure DOM (Split screen)
